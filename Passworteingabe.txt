@@ -1,0 +1,8 @@
+User gibt Passwort ein
+n = 0
+wenn Passwort richtig 
+  weiterleiten zum Account sonst
+n+1 
+wenn n + 1 >3 Zugriff sperren und Schleife beenden sonst 
+Passwort nochmal eingeben
+wiederhole ab Zeile 3
